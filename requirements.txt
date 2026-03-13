@@ -1,0 +1,28 @@
+# Psychology RAG Chatbot Requirements
+# Install with: pip install -r requirements.txt
+
+# Core ML Libraries
+transformers>=4.35.0
+sentence-transformers>=2.2.2
+torch>=2.0.0
+accelerate>=0.24.0
+
+# Vector Database
+faiss-cpu>=1.7.4
+
+# NLP Utilities
+textblob>=0.17.1
+
+# UI Framework
+gradio>=4.0.0
+
+# Optional API-based LLMs (recommended for stronger model quality)
+openai>=1.30.0
+python-dotenv>=1.0.1
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Optional: For GPU support, install instead:
+# faiss-gpu>=1.7.4
